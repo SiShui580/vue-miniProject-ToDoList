@@ -7,11 +7,18 @@
   "scripts": {
     "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
     "start": "npm run dev",
-    "build": "node build/build.js"
+    "build": "node build/build.js",
+    "server": "node server.js"
   },
   "dependencies": {
+    "echarts": "^6.0.0",
+    "express": "^4.19.2",
+    "sharedb": "^5.2.2",
+    "@teamwork/websocket-json-stream": "^2.0.0",
+    "ws": "^8.18.0",
     "vue": "^2.5.2",
-    "vue-router": "^3.0.1"
+    "vue-router": "^3.0.1",
+    "vuex": "^3.6.2"
   },
   "devDependencies": {
     "autoprefixer": "^7.1.2",
